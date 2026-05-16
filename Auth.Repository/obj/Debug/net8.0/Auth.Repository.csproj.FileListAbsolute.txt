@@ -1,0 +1,17 @@
+C:\AuthProject\AuthenticationSolution\Auth.Repository\bin\Debug\net8.0\Auth.Repository.deps.json
+C:\AuthProject\AuthenticationSolution\Auth.Repository\bin\Debug\net8.0\Auth.Repository.dll
+C:\AuthProject\AuthenticationSolution\Auth.Repository\bin\Debug\net8.0\Auth.Repository.pdb
+C:\AuthProject\AuthenticationSolution\Auth.Repository\bin\Debug\net8.0\Auth.Interface.dll
+C:\AuthProject\AuthenticationSolution\Auth.Repository\bin\Debug\net8.0\Auth.Models.dll
+C:\AuthProject\AuthenticationSolution\Auth.Repository\bin\Debug\net8.0\Auth.Interface.pdb
+C:\AuthProject\AuthenticationSolution\Auth.Repository\bin\Debug\net8.0\Auth.Models.pdb
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\Auth.Repository.csproj.AssemblyReference.cache
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\Auth.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\Auth.Repository.AssemblyInfoInputs.cache
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\Auth.Repository.AssemblyInfo.cs
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\Auth.Repository.csproj.CoreCompileInputs.cache
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\Auth.Rep.77F0974C.Up2Date
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\Auth.Repository.dll
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\refint\Auth.Repository.dll
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\Auth.Repository.pdb
+C:\AuthProject\AuthenticationSolution\Auth.Repository\obj\Debug\net8.0\ref\Auth.Repository.dll

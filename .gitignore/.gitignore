@@ -1,0 +1,8 @@
+im going to cerate a documentation for the placement module and i have requirement for this company registration and company can give the eligibility criteria for the collage if company select the common then it is applicable for the out of students also if out of students can apply then they must pay the registration fee for the form and  
+
+
+ .vs/
+bin/
+obj/
+*.user
+*.suo

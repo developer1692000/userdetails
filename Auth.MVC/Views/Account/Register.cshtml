@@ -1,0 +1,72 @@
+﻿@model Auth.Models.User
+
+<div class="row justify-content-center">
+
+    <div class="col-md-4">
+
+        <div class="card p-4 shadow">
+
+            <h2 class="text-center mb-4">
+                Register
+            </h2>
+
+            <form method="post">
+
+                <div class="mb-3">
+
+                    <input type="text"
+                           asp-for="Name"
+                           class="form-control"
+                           placeholder="Enter Name" />
+
+                </div>
+
+                <div class="mb-3">
+
+                    <input type="email"
+                           asp-for="Email"
+                           class="form-control"
+                           placeholder="Enter Email" />
+
+                </div>
+
+                <div class="mb-3">
+
+                    <input type="password"
+                           asp-for="Password"
+                           class="form-control"
+                           placeholder="Enter Password" />
+
+                </div>
+
+                <button type="submit"
+                        class="btn btn-success w-100">
+
+                    Register
+
+                </button>
+
+            </form>
+
+            <div class="text-center mt-3">
+
+                <a asp-controller="Account"
+                   asp-action="Login">
+
+                    Back To Login
+
+                </a>
+
+            </div>
+
+            <h5 class="text-danger text-center mt-2">
+
+                @ViewBag.Message
+
+            </h5>
+
+        </div>
+
+    </div>
+
+</div>

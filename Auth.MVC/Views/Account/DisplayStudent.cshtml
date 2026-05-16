@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Display Student";
+}
+
+@model List<Auth.Models.UserDetails>
+<h3>@ViewBag.UserName</h3>
+
+<h5>@ViewBag.Email</h5>
+<h2>Student Details</h2>
+
+<table class="table table-bordered">
+
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>City</th>
+        <th>Gender</th>
+        <th>Address</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Id</td>
+            <td>@item.Name</td>
+            <td>@item.Email</td>
+            <td>@item.Phone</td>
+            <td>@item.City</td>
+            <td>@item.Gender</td>
+            <td>@item.Address</td>
+        </tr>
+    }
+
+</table>

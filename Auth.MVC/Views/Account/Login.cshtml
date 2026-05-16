@@ -1,0 +1,78 @@
+﻿@model Auth.Models.User
+
+@Html.Hidden("LoginUrl", Url.Action("Login", "Account"))
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<div class="row justify-content-center">
+
+    <div class="col-md-4">
+
+        <div class="card p-4 shadow">
+
+            <h2 class="text-center mb-4">Login</h2>
+
+            <div class="mb-3">
+                <input type="email" id="email" class="form-control" placeholder="Enter Email" />
+            </div>
+
+            <div class="mb-3">
+                <input type="password" id="password" class="form-control" placeholder="Enter Password" />
+            </div>
+
+            <button id="btnLogin" class="btn btn-primary w-100">
+                Login
+            </button>
+
+            <div class="text-center mt-3">
+                <a asp-controller="Account" asp-action="Register">
+                    Register Here
+                </a>
+            </div>
+
+            <h5 class="text-danger text-center mt-2" id="msg"></h5>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script>
+
+        $(document).ready(function () {
+
+            $("#btnLogin").click(function () {
+
+                var user = {
+                    email: $("#email").val(),
+                    password: $("#password").val()
+                };
+
+                // ✅ READ FROM HIDDEN FIELD (THIS IS WHAT YOU ASKED)
+                var loginUrl = $("#LoginUrl").val();
+
+                $.ajax({
+                    url: loginUrl,
+                    type: 'POST',
+                    data: user,
+
+                    success: function (res) {
+
+                        window.location.href = '@Url.Action("DisplayStudent", "Account")';
+                    },
+
+                    error: function () {
+                        $("#msg").text("Server Error");
+                    }
+                });
+
+            });
+
+        });
+
+    </script>
+
+}
